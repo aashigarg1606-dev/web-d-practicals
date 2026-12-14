@@ -1,0 +1,52 @@
+body {
+    margin: 20px;
+    font-family: Arial;
+    border: 1px solid black;
+    padding-bottom: 20px;
+}
+
+/* Block element */
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* Inline-block and float */
+.main-menu a {
+    display: inline-block;
+    float: left;
+    background-color: lightblue;
+    color: black;
+    padding: 6px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* Second navigation menu */
+.user-menu a {
+    display: inline-block;
+    float: left;
+    background-color: lightgreen;
+    color: black;
+    padding: 6px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* Clear property */
+.clear {
+    clear: both;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
